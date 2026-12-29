@@ -506,7 +506,7 @@ python -c "from huggingface_hub import snapshot_download; snapshot_download(repo
 python -c "from huggingface_hub import hf_hub_download; hf_hub_download(repo_id='DempseyWen/SiMO', filename='path/to/checkpoint.pth')"
 ```
 
-The downloaded checkpoints will be saved to `~/.cache/huggingface/hub/`. You can also manually download from [Hugging Face](https://huggingface.co/DempseyWen/SiMO) or [ModelScope](https://modelscope.cn/models/YuanGi/SiMO).
+the downloaded checkpoints will be saved to `~/.cache/huggingface/hub/`. you can also manually download from [hugging face](https://huggingface.co/DempseyWen/SiMO) or [modelscope](https://modelscope.cn/models/YuanGi/SiMO).
 ---
 
 ## Project Structure
