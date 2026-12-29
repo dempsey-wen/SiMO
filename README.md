@@ -4,13 +4,14 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2603.08240-b31b1b.svg)](https://arxiv.org/abs/2603.08240)
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black?logo=github)](https://github.com/dempsey-wen/SiMO)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?logo=huggingface&logoColor=white)](https://huggingface.co/DempseyWen/SiMO)
+[![ModelScope](https://img.shields.io/badge/ModelScope-Models-624AFF)](https://modelscope.cn/models/YuanGi/SiMO)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Official PyTorch Implementation**
 
 This repository contains the official implementation of the paper "Single-Modal-Operable Multimodal Collaborative Perception" (ICLR 2026).
 
-> **🎉 Update**: Pretrained checkpoints are now available! Download them from our [Hugging Face repository](https://huggingface.co/DempseyWen/SiMO).
+> **🎉 Update**: Pretrained checkpoints are now available! Download them from [Hugging Face](https://huggingface.co/DempseyWen/SiMO) or [ModelScope](https://modelscope.cn/models/YuanGi/SiMO).
 ---
 
 ## Abstract
@@ -485,12 +486,12 @@ python opencood/tools/inference.py \
 
 ## Model Zoo
 
-Pretrained models are available on [Hugging Face](https://huggingface.co/DempseyWen/SiMO).
+Pretrained models are available on [Hugging Face](https://huggingface.co/DempseyWen/SiMO) and [ModelScope](https://modelscope.cn/models/YuanGi/SiMO).
 
 | Model | Dataset | Config | Checkpoint |
 |-------|---------|--------|------------|
-| SiMO-PF | OPV2V-H | [Config](opencood/hypes_yaml/opv2v/MoreModality/lidar_camera_lamma3_pyramid_fusion.yaml) | [🤗 HF](https://huggingface.co/DempseyWen/SiMO/blob/main/SiMO_PF) |
-| SiMO-AttFuse | OPV2V-H | [Config](opencood/hypes_yaml/opv2v/MoreModality/lidar_camera_lamma3_attfuse.yaml) | [🤗 HF](https://huggingface.co/DempseyWen/SiMO/blob/main/SiMO_AF) |
+| SiMO-PF | OPV2V-H | [Config](opencood/hypes_yaml/opv2v/MoreModality/lidar_camera_lamma3_pyramid_fusion.yaml) | [🤗 HF](https://huggingface.co/DempseyWen/SiMO/blob/main/SiMO_PF) · [ModelScope](https://modelscope.cn/models/YuanGi/SiMO/resolve/master/SiMO_PF/net_epoch27.pth) |
+| SiMO-AttFuse | OPV2V-H | [Config](opencood/hypes_yaml/opv2v/MoreModality/lidar_camera_lamma3_attfuse.yaml) | [🤗 HF](https://huggingface.co/DempseyWen/SiMO/blob/main/SiMO_AF) · [ModelScope](https://modelscope.cn/models/YuanGi/SiMO/resolve/master/SiMO_AF/net_epoch21.pth) |
 
 ### Download Models from Hugging Face
 
@@ -505,7 +506,7 @@ python -c "from huggingface_hub import snapshot_download; snapshot_download(repo
 python -c "from huggingface_hub import hf_hub_download; hf_hub_download(repo_id='DempseyWen/SiMO', filename='path/to/checkpoint.pth')"
 ```
 
-The downloaded checkpoints will be saved to `~/.cache/huggingface/hub/`. You can also manually download from [Hugging Face](https://huggingface.co/DempseyWen/SiMO).
+The downloaded checkpoints will be saved to `~/.cache/huggingface/hub/`. You can also manually download from [Hugging Face](https://huggingface.co/DempseyWen/SiMO) or [ModelScope](https://modelscope.cn/models/YuanGi/SiMO).
 ---
 
 ## Project Structure
